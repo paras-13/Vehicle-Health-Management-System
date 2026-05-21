@@ -1,0 +1,20 @@
+feature,status,reason
+year,SELECTED,Passed all checks
+engine_rpm,SELECTED,Passed all checks
+vehicle_speed_mph,SELECTED,Passed all checks
+engine_temp_celsius,SELECTED,Passed all checks
+ambient_temp_celsius,SELECTED,Passed all checks
+o2_sensor_percent,SELECTED,Passed all checks
+hc_ppm,SELECTED,Passed all checks
+co_percent,SELECTED,Passed all checks
+nox_ppm,SELECTED,Passed all checks
+oil_pressure_psi,SELECTED,Passed all checks
+oil_sensor_voltage,SELECTED,Passed all checks
+chassis_vibration_1_3hz,SELECTED,Passed all checks
+knock_sensor_frequency_hz,SELECTED,Passed all checks
+engine_vibration_freq_hz,SELECTED,Passed all checks
+cabin_noise_db,SELECTED,Passed all checks
+wheel_speed_rpm,SELECTED,Passed all checks
+crankshaft_rpm,SELECTED,Passed all checks
+has_fault,EXCLUDED,In exclusion list
+fault_severity,EXCLUDED,In exclusion list

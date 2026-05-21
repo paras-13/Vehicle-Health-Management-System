@@ -1,0 +1,15 @@
+Simple Linear Regression Report
+===============================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Top predictors by R^2:
+                  feature       r2      coef  intercept
+  chassis_vibration_1_3hz 0.094663  1.503897   3.217850
+                   hc_ppm 0.076533  0.006970   3.222258
+       oil_sensor_voltage 0.069666 -1.509167   7.980640
+         oil_pressure_psi 0.069652 -0.060368   7.226153
+knock_sensor_frequency_hz 0.061660  0.000348   3.514622
+               co_percent 0.009710  1.359667   3.746653
+                  nox_ppm 0.007846  0.000570   3.631371
+           cabin_noise_db 0.002302  0.018506   3.044997
+ engine_vibration_freq_hz 0.001547  0.007372   3.798115
+        o2_sensor_percent 0.000875  0.114774   3.932967

@@ -1,0 +1,6 @@
+Polynomial Regression Report
+=============================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Degree: 2
+Best predictor: chassis_vibration_1_3hz
+R^2: 0.0985

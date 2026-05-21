@@ -1,0 +1,25 @@
+Lasso Regression Report
+=======================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+CV folds: 5
+Selected alpha_: 2.00225
+R^2: 0.3517
+RMSE: 2.7055
+
+Top coefficients by absolute value:
+                  feature      coef
+         oil_pressure_psi -0.114794
+           cabin_noise_db  0.015955
+                   hc_ppm  0.008939
+                  nox_ppm  0.001210
+           crankshaft_rpm  0.000848
+knock_sensor_frequency_hz  0.000441
+               engine_rpm  0.000204
+          wheel_speed_rpm  0.000125
+                     year  0.000000
+               co_percent  0.000000
+        o2_sensor_percent  0.000000
+      engine_temp_celsius  0.000000
+     ambient_temp_celsius  0.000000
+        vehicle_speed_mph  0.000000
+       oil_sensor_voltage  0.000000

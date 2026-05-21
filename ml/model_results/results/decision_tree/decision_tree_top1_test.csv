@@ -1,0 +1,1001 @@
+actual_label,predicted_label,max_score
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Degraded shock absorber,1.0
+Failed shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Low oil pressure,Low oil pressure,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Failed shock absorber,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Low oil pressure,Low oil pressure,1.0
+Low oil pressure,Low oil pressure,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Degraded shock absorber,Failed shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,All systems normal,0.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Low oil pressure,Low oil pressure,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Low oil pressure,Low oil pressure,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Low oil pressure,Low oil pressure,1.0
+EGR valve malfunction,All systems normal,0.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Degraded shock absorber,Failed shock absorber,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Low oil pressure,Low oil pressure,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Low oil pressure,Low oil pressure,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed shock absorber,All systems normal,0.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Engine misfire - ignition system,All systems normal,0.5
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Degraded shock absorber,Failed shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Failed shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Failed shock absorber,Failed shock absorber,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,0.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Failed shock absorber,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed shock absorber,Degraded shock absorber,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Low oil pressure,Low oil pressure,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,0.5
+All systems normal,All systems normal,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Failed shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Low oil pressure,Low oil pressure,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Low oil pressure,Low oil pressure,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Failed shock absorber,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Low oil pressure,Low oil pressure,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Low oil pressure,Low oil pressure,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Low oil pressure,Low oil pressure,1.0
+Low oil pressure,Low oil pressure,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Low oil pressure,Low oil pressure,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Low oil pressure,Low oil pressure,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Failed shock absorber,Degraded shock absorber,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Low oil pressure,Low oil pressure,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Low oil pressure,Low oil pressure,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Low oil pressure,Low oil pressure,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+Failed shock absorber,Failed shock absorber,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+All systems normal,All systems normal,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+All systems normal,All systems normal,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+All systems normal,All systems normal,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Rich mixture - clogged air filter,Rich mixture - clogged air filter,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+All systems normal,All systems normal,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Failed catalytic converter,Failed catalytic converter,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+All systems normal,All systems normal,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Low oil pressure,Low oil pressure,1.0
+Low oil pressure,Low oil pressure,1.0
+Engine detonation/knocking,Engine detonation/knocking,1.0
+EGR valve malfunction,EGR valve malfunction,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Excessive cabin noise,Excessive cabin noise,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Low oil pressure,Low oil pressure,1.0
+All systems normal,All systems normal,1.0
+Engine misfire - ignition system,Engine misfire - ignition system,1.0
+Failed shock absorber,Failed shock absorber,1.0
+Degraded shock absorber,Degraded shock absorber,1.0
+Lean mixture - weak fuel pump,Lean mixture - weak fuel pump,1.0
+Excessive cabin noise,Excessive cabin noise,1.0

@@ -1,0 +1,11 @@
+Split: 70_30 (test_size=0.3)
+
+Model	TestAcc	TestF1_Micro	TestF1_Macro
+decision_tree	0.982	0.982	0.976
+random_forest	0.989	0.989	0.982
+gradient_boosting	0.987	0.987	0.981
+xgboost	0.989	0.989	0.983
+lightgbm	0.989	0.989	0.982
+svm	0.981	0.981	0.972
+logistic_regression	0.984	0.984	0.977
+mlp	0.983	0.983	0.976

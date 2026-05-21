@@ -1,0 +1,23 @@
+Metrics (80/20 split)
+
+SELECTED
+model	accuracy	precision_micro	recall_micro	f1_micro	precision_macro	recall_macro	f1_macro
+decision_tree	0.983	0.983	0.983	0.983	0.978	0.975	0.976
+random_forest	0.990	0.990	0.990	0.990	0.988	0.981	0.984
+gradient_boosting	0.983	0.983	0.983	0.983	0.976	0.975	0.976
+xgboost	0.986	0.986	0.986	0.986	0.979	0.979	0.979
+lightgbm	0.988	0.988	0.988	0.988	0.982	0.981	0.981
+svm	0.984	0.984	0.984	0.984	0.979	0.975	0.976
+logistic_regression	0.987	0.987	0.987	0.987	0.982	0.980	0.981
+mlp	0.976	0.976	0.976	0.976	0.965	0.968	0.966
+
+REJECTED
+model	accuracy	precision_micro	recall_micro	f1_micro	precision_macro	recall_macro	f1_macro
+knn	0.900	0.900	0.900	0.900	0.941	0.862	0.894
+naive_bayes	0.946	0.946	0.946	0.946	0.941	0.955	0.936
+ridge_regression	0.899	0.899	0.899	0.899	0.943	0.873	0.890
+lasso_regression	0.983	0.983	0.983	0.983	0.977	0.974	0.976
+
+HYBRID
+model	accuracy	precision_micro	recall_micro	f1_micro	precision_macro	recall_macro	f1_macro
+ann_rf_avg	0.988	0.988	0.988	0.988	0.985	0.980	0.982

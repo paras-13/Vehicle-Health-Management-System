@@ -1,0 +1,12 @@
+Semi-Partial Correlation Report
+=================================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Threshold: |r| >= 0.7
+
+Target: has_fault
+---------------
+No features met the threshold.
+
+Target: fault_severity
+---------------
+No features met the threshold.

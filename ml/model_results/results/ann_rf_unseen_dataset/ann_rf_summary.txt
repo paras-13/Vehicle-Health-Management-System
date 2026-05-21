@@ -1,0 +1,11 @@
+ANN + RandomForest Ensemble Evaluation
+
+Accuracy: 0.7224
+F1 Micro: 0.7224
+F1 Macro: 0.6774806778803171
+Severity: rule-based piecewise scoring (0-10 -> 0-1)
+
+Outputs:
+- results/ann_rf_unseen_dataset/ann_rf_fault_scores.csv
+- results/ann_rf_unseen_dataset/ann_rf_confusion.csv
+- results/ann_rf_unseen_dataset/ann_rf_metrics.json

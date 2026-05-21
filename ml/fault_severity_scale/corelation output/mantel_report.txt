@@ -1,0 +1,13 @@
+Mantel Test Report
+===================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Permutations: 999
+
+Target: has_fault
+Mantel r: -0.0606
+p-value: 0.0040
+
+Target: fault_severity
+Mantel r: 0.0611
+p-value: 0.0010
+

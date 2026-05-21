@@ -1,0 +1,8 @@
+Polychoric Correlation Report (Normal-Scores Approximation)
+===============================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Ordinal columns: ['has_fault', 'fault_severity_ord']
+
+                    has_fault  fault_severity_ord
+has_fault            1.000000            0.671917
+fault_severity_ord   0.671917            1.000000

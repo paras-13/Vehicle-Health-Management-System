@@ -1,0 +1,9 @@
+Point-Biserial Correlation Report
+==================================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Features tested: 18
+Threshold: |r| >= 0.7
+
+Strong Features
+---------------
+fault_severity: r=0.8882, p=0

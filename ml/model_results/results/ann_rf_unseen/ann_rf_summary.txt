@@ -1,0 +1,11 @@
+ANN + RandomForest Ensemble Evaluation
+
+Accuracy: 0.0864462392730944
+F1 Micro: 0.0864462392730944
+F1 Macro: 0.05174548082131447
+Unknown label count (unseen in training): 4076
+
+Outputs:
+- /home/atharva/Desktop/TRIALS/model results/results/ann_rf_unseen/ann_rf_fault_scores.csv
+- /home/atharva/Desktop/TRIALS/model results/results/ann_rf_unseen/ann_rf_confusion.csv
+- /home/atharva/Desktop/TRIALS/model results/results/ann_rf_unseen/ann_rf_metrics.json

@@ -1,0 +1,19 @@
+Chatterjee Correlation Report
+==============================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Numeric columns: 19
+Threshold: |r| >= 0.7
+
+Strong Correlations (Numeric)
+----------------------------------
+fault_severity vs has_fault: 0.9997
+crankshaft_rpm vs engine_rpm: 0.9995
+oil_pressure_psi vs oil_sensor_voltage: 0.9994
+oil_sensor_voltage vs oil_pressure_psi: 0.9938
+wheel_speed_rpm vs vehicle_speed_mph: 0.9900
+vehicle_speed_mph vs wheel_speed_rpm: 0.9895
+engine_vibration_freq_hz vs engine_rpm: 0.9629
+engine_rpm vs crankshaft_rpm: 0.8766
+engine_vibration_freq_hz vs crankshaft_rpm: 0.8481
+engine_rpm vs engine_vibration_freq_hz: 0.8359
+crankshaft_rpm vs engine_vibration_freq_hz: 0.8348

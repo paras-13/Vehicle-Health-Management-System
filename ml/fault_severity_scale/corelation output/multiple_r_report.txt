@@ -1,0 +1,13 @@
+Multiple Correlation (R) Report
+================================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Predictors: ['year', 'engine_rpm', 'vehicle_speed_mph', 'engine_temp_celsius', 'ambient_temp_celsius', 'o2_sensor_percent', 'hc_ppm', 'co_percent', 'nox_ppm', 'oil_pressure_psi', 'oil_sensor_voltage', 'chassis_vibration_1_3hz', 'knock_sensor_frequency_hz', 'engine_vibration_freq_hz', 'cabin_noise_db', 'wheel_speed_rpm', 'crankshaft_rpm']
+
+Target: has_fault
+R^2: 0.6098
+Multiple R: 0.7809
+
+Target: fault_severity
+R^2: 0.6540
+Multiple R: 0.8087
+

@@ -1,0 +1,8 @@
+{
+  "train": {
+    "accuracy": 0.664
+  },
+  "test": {
+    "accuracy": 0.649
+  }
+}

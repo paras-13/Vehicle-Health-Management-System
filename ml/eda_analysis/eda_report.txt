@@ -1,0 +1,266 @@
+Vehicle Health Diagnostics - EDA Report
+============================================
+
+Dataset path: /home/atharva/Documents/CAPSTONE/Dataset/Perfect dataset/vehicle_health_diagnostics_dataset.csv
+Rows, Columns: (5000, 26)
+
+Column Types
+------------
+record_id: str
+timestamp: str
+vehicle_id: str
+make: str
+model: str
+year: int64
+engine_rpm: int64
+vehicle_speed_mph: float64
+engine_temp_celsius: float64
+ambient_temp_celsius: float64
+o2_sensor_percent: float64
+hc_ppm: int64
+co_percent: float64
+nox_ppm: int64
+oil_pressure_psi: float64
+oil_sensor_voltage: float64
+chassis_vibration_1_3hz: float64
+knock_sensor_frequency_hz: int64
+engine_vibration_freq_hz: float64
+cabin_noise_db: float64
+wheel_speed_rpm: float64
+crankshaft_rpm: int64
+health_status: str
+has_fault: int64
+fault_severity: float64
+fault_description: str
+
+Missing Values
+--------------
+record_id: 0
+timestamp: 0
+vehicle_id: 0
+make: 0
+model: 0
+year: 0
+engine_rpm: 0
+vehicle_speed_mph: 0
+engine_temp_celsius: 0
+ambient_temp_celsius: 0
+o2_sensor_percent: 0
+hc_ppm: 0
+co_percent: 0
+nox_ppm: 0
+oil_pressure_psi: 0
+oil_sensor_voltage: 0
+chassis_vibration_1_3hz: 0
+knock_sensor_frequency_hz: 0
+engine_vibration_freq_hz: 0
+cabin_noise_db: 0
+wheel_speed_rpm: 0
+crankshaft_rpm: 0
+health_status: 0
+has_fault: 0
+fault_severity: 0
+fault_description: 0
+
+Duplicate rows: 0
+
+Numeric Summary (describe)
+--------------------------
+              year   engine_rpm  vehicle_speed_mph  engine_temp_celsius  ambient_temp_celsius  o2_sensor_percent       hc_ppm   co_percent      nox_ppm  oil_pressure_psi  oil_sensor_voltage  chassis_vibration_1_3hz  knock_sensor_frequency_hz  engine_vibration_freq_hz  cabin_noise_db  wheel_speed_rpm  crankshaft_rpm    has_fault  fault_severity
+count  5000.000000  5000.000000        5000.000000          5000.000000            5000.00000        5000.000000  5000.000000  5000.000000  5000.000000       5000.000000         5000.000000              5000.000000                5000.000000               5000.000000     5000.000000      5000.000000     5000.000000  5000.000000      5000.00000
+mean   2016.455600  2320.080000          39.876200            92.559740              14.68628           1.356170   124.306600     0.251508   802.714400         51.973146            2.578920                 0.579009                1650.864200                 39.408668       56.393520       510.439480     2319.621400     0.652400         4.08862
+std       4.013633  1062.763702          22.947312             7.143242              14.38610           0.865973   133.388261     0.243546   522.551134         14.691194            0.587724                 0.687497                2399.951455                 17.928024        8.712331       293.762019     1062.863681     0.476256         3.36046
+min    2010.000000   800.000000           0.000000            80.000000             -10.00000           0.100000    20.000000     0.050000   300.000000          5.100000            0.700000                 0.100000                 100.000000                 11.330000       45.000000        -4.700000      790.000000     0.000000         0.00000
+25%    2013.000000  1500.000000          20.400000            86.375000               2.10000           0.790000    54.000000     0.120000   484.000000         43.262500            2.230000                 0.239000                 629.000000                 23.765000       50.100000       260.000000     1491.000000     0.000000         0.00000
+50%    2016.000000  2000.000000          39.900000            92.600000              14.40000           1.250000    89.000000     0.180000   679.000000         52.360000            2.590000                 0.386000                1134.500000                 39.865000       55.300000       510.200000     2009.000000     1.000000         4.55000
+75%    2020.000000  3000.000000          59.600000            98.700000              27.10000           1.680000   123.000000     0.250000   862.000000         63.120000            3.020000                 0.530000                1632.000000                 56.560000       60.900000       764.450000     3009.000000     1.000000         6.80000
+max    2023.000000  4000.000000          80.000000           105.000000              40.00000           5.000000   799.000000     1.200000  2993.000000         77.980000            3.620000                 3.995000               14996.000000                 81.610000       95.000000      1027.500000     4009.000000     1.000000        10.00000
+
+Categorical Value Counts (top 10)
+----------------------------------
+record_id:
+record_id
+REC_04589    1
+REC_03730    1
+REC_04854    1
+REC_04315    1
+REC_00412    1
+REC_00130    1
+REC_04757    1
+REC_02688    1
+REC_03102    1
+REC_02708    1
+
+timestamp:
+timestamp
+2024-06-18 11:00:00    5
+2024-09-27 04:00:00    5
+2024-10-02 09:00:00    5
+2024-10-16 03:00:00    5
+2024-11-03 13:00:00    5
+2024-01-26 18:00:00    4
+2024-01-28 05:00:00    4
+2024-02-04 12:00:00    4
+2024-02-08 04:00:00    4
+2024-03-03 06:00:00    4
+
+vehicle_id:
+vehicle_id
+VEH_036    129
+VEH_007    121
+VEH_002    116
+VEH_016    115
+VEH_001    115
+VEH_013    115
+VEH_029    112
+VEH_030    110
+VEH_040    110
+VEH_017    109
+
+make:
+make
+Kia         649
+Honda       648
+Ford        628
+Mercedes    626
+Toyota      622
+Audi        622
+Hyundai     618
+BMW         587
+
+model:
+model
+SUV          1273
+Sedan        1261
+Coupe        1239
+Hatchback    1227
+
+health_status:
+health_status
+normal                     1738
+damper_degraded             406
+misfire_ignition            380
+rich_mixture                380
+oil_pressure_low            349
+lean_mixture                339
+engine_knocking             323
+catalytic_converter_bad     303
+egr_failure                 296
+cabin_drone                 251
+
+fault_description:
+fault_description
+All systems normal                   1738
+Degraded shock absorber               406
+Engine misfire - ignition system      380
+Rich mixture - clogged air filter     380
+Low oil pressure                      349
+Lean mixture - weak fuel pump         339
+Engine detonation/knocking            323
+Failed catalytic converter            303
+EGR valve malfunction                 296
+Excessive cabin noise                 251
+
+Outliers (IQR Rule)
+---------------------
+year: 0 outliers (range 2002.500 to 2030.500)
+engine_rpm: 0 outliers (range -750.000 to 5250.000)
+vehicle_speed_mph: 0 outliers (range -38.400 to 118.400)
+engine_temp_celsius: 0 outliers (range 67.887 to 117.188)
+ambient_temp_celsius: 0 outliers (range -35.400 to 64.600)
+o2_sensor_percent: 336 outliers (range -0.545 to 3.015)
+hc_ppm: 603 outliers (range -49.500 to 226.500)
+co_percent: 640 outliers (range -0.075 to 0.445)
+nox_ppm: 560 outliers (range -83.000 to 1429.000)
+oil_pressure_psi: 114 outliers (range 13.476 to 92.906)
+oil_sensor_voltage: 115 outliers (range 1.045 to 4.205)
+chassis_vibration_1_3hz: 602 outliers (range -0.198 to 0.967)
+knock_sensor_frequency_hz: 323 outliers (range -875.500 to 3136.500)
+engine_vibration_freq_hz: 0 outliers (range -25.428 to 105.752)
+cabin_noise_db: 226 outliers (range 33.900 to 77.100)
+wheel_speed_rpm: 0 outliers (range -496.675 to 1521.125)
+crankshaft_rpm: 0 outliers (range -786.000 to 5286.000)
+has_fault: 0 outliers (range -1.500 to 2.500)
+fault_severity: 0 outliers (range -10.200 to 17.000)
+
+Top Absolute Correlations (Numeric)
+----------------------------------
+oil_sensor_voltage vs oil_pressure_psi: 1.0000
+oil_pressure_psi vs oil_sensor_voltage: 1.0000
+engine_rpm vs crankshaft_rpm: 1.0000
+crankshaft_rpm vs engine_rpm: 1.0000
+wheel_speed_rpm vs vehicle_speed_mph: 1.0000
+vehicle_speed_mph vs wheel_speed_rpm: 1.0000
+engine_rpm vs engine_vibration_freq_hz: 0.9865
+engine_vibration_freq_hz vs engine_rpm: 0.9865
+engine_vibration_freq_hz vs crankshaft_rpm: 0.9865
+crankshaft_rpm vs engine_vibration_freq_hz: 0.9865
+fault_severity vs has_fault: 0.8882
+has_fault vs fault_severity: 0.8882
+oil_pressure_psi vs crankshaft_rpm: 0.6764
+crankshaft_rpm vs oil_pressure_psi: 0.6764
+crankshaft_rpm vs oil_sensor_voltage: 0.6764
+
+Correlation vs has_fault (binary)
+----------------------------------
+
+Correlation vs fault_severity
+------------------------------
+fault_severity: 0.9585
+has_fault: 0.7203
+oil_sensor_voltage: -0.3152
+oil_pressure_psi: -0.3151
+chassis_vibration_1_3hz: 0.3146
+knock_sensor_frequency_hz: 0.2683
+hc_ppm: 0.2634
+engine_vibration_freq_hz: 0.0437
+nox_ppm: -0.0222
+ambient_temp_celsius: 0.0199
+engine_temp_celsius: -0.0155
+co_percent: -0.0146
+o2_sensor_percent: -0.0136
+wheel_speed_rpm: 0.0123
+vehicle_speed_mph: 0.0122
+year: 0.0100
+engine_rpm: -0.0020
+crankshaft_rpm: -0.0020
+cabin_noise_db: -0.0017
+
+Correlation vs fault_description (top categories)
+--------------------------------------------------
+                                       year  engine_rpm  vehicle_speed_mph  engine_temp_celsius  ambient_temp_celsius  o2_sensor_percent    hc_ppm  co_percent   nox_ppm  oil_pressure_psi  oil_sensor_voltage  chassis_vibration_1_3hz  knock_sensor_frequency_hz  engine_vibration_freq_hz  cabin_noise_db  wheel_speed_rpm  crankshaft_rpm  has_fault  fault_severity
+All systems normal                -0.009087    0.005810          -0.011847             0.016768             -0.036328          -0.093909 -0.248511   -0.263283 -0.251222          0.134210            0.134205                -0.241487                  -0.171755                 -0.025330       -0.119434        -0.011884        0.005862  -1.000000       -0.888187
+Degraded shock absorber            0.016243   -0.004239           0.023780             0.009600              0.007486          -0.026802 -0.095593   -0.102388 -0.090477          0.047213            0.047221                 0.462034                  -0.077850                 -0.015275       -0.057010         0.023740       -0.004346   0.216995        0.083422
+Engine misfire - ignition system   0.018218   -0.006556          -0.010304            -0.008084              0.016523          -0.030162  0.811340   -0.100021 -0.092359          0.056727            0.056560                -0.096070                  -0.072768                  0.138427       -0.047029        -0.010241       -0.006631   0.209341        0.290159
+Rich mixture - clogged air filter -0.009051    0.010916          -0.014258            -0.025297              0.024917          -0.367287 -0.096426    0.633498 -0.091996          0.061331            0.061312                -0.092725                  -0.078131                 -0.002898       -0.054428        -0.014255        0.010850   0.209341        0.075318
+Low oil pressure                   0.007040    0.003909           0.007615             0.010775              0.016276          -0.038011 -0.095141   -0.108768 -0.092460         -0.661058           -0.661058                -0.091982                  -0.066095                 -0.006515       -0.049252         0.007638        0.003861   0.199950        0.398712
+Lean mixture - weak fuel pump      0.006254    0.016240           0.026949             0.010598              0.018513           0.812527 -0.091188   -0.092781  0.527320          0.063966            0.063904                -0.092600                  -0.065823                  0.005345       -0.054309         0.027084        0.016337   0.196854        0.067585
+Engine detonation/knocking         0.006455    0.004987           0.006506             0.005650              0.003486          -0.032683 -0.083225   -0.095677 -0.089752          0.048943            0.049078                -0.093915                   0.935936                 -0.005911       -0.046698         0.006356        0.004993   0.191823        0.272591
+Failed catalytic converter        -0.011498   -0.025072          -0.007394            -0.029046              0.014950          -0.040068  0.316021    0.590961 -0.089365          0.026567            0.026598                -0.085958                  -0.066052                 -0.034580       -0.036049        -0.007301       -0.025014   0.185393        0.078120
+EGR valve malfunction             -0.016441   -0.005378          -0.009099             0.002458             -0.004073          -0.026040 -0.083941   -0.081524  0.686979          0.044365            0.044430                -0.086568                  -0.058477                 -0.016633       -0.038016        -0.009259       -0.005278   0.183103        0.064205
+Excessive cabin noise             -0.006472   -0.002965          -0.001654             0.006348             -0.024187          -0.031574 -0.080190   -0.084884 -0.079153          0.035388            0.035428                -0.078804                  -0.052045                 -0.012690        0.744452        -0.001733       -0.002985   0.167810        0.069198
+
+Numeric Means by health_status
+-------------------------------
+                                year   engine_rpm  vehicle_speed_mph  engine_temp_celsius  ambient_temp_celsius  o2_sensor_percent      hc_ppm  co_percent      nox_ppm  oil_pressure_psi  oil_sensor_voltage  chassis_vibration_1_3hz  knock_sensor_frequency_hz  engine_vibration_freq_hz  cabin_noise_db  wheel_speed_rpm  crankshaft_rpm  has_fault  fault_severity
+health_status                                                                                                                                                                                                                                                                                                                                                          
+cabin_drone              2016.342629  2306.374502          39.711155            92.756972             13.172908           1.237251   77.784861    0.161594   622.820717         54.234303            2.669482                 0.343375                1107.613546                 38.419203       84.602789       508.224701     2305.820717        1.0        5.100000
+catalytic_converter_bad  2016.273927  2215.181518          39.208251            91.742904             15.533003           1.219571  290.257426    0.818119   618.874587         53.509670            2.640462                 0.346360                1026.788779                 36.968053       55.157096       501.996370     2214.957096        1.0        5.122112
+damper_degraded          2016.674877  2304.926108          41.711576            92.790394             15.048522           1.278103   81.418719    0.167635   643.692118         54.306108            2.672266                 1.647409                1022.445813                 38.487586       54.722906       533.896059     2304.086207        1.0        5.031527
+damper_failed            2016.502128  2293.617021          39.687234            92.013191             13.857021           1.234809   80.455319    0.165021   610.761702         54.380638            2.675234                 3.018323                1001.748936                 38.277957       54.916596       508.279574     2293.038298        1.0        9.009362
+egr_failure              2016.192568  2297.297297          39.043919            92.629730             14.452703           1.266284   79.675676    0.172365  2233.638514         54.571149            2.683007                 0.341777                1091.449324                 38.220068       55.073311       499.597635     2297.260135        1.0        4.948649
+engine_knocking          2016.554180  2340.247678          40.444272            92.713313             14.877090           1.248483   82.068111    0.162848   624.266254         54.708978            2.688669                 0.333344               10197.349845                 39.005480       54.845511       517.543653     2339.814241        1.0        7.573994
+lean_mixture             2016.548673  2384.070796          42.169027            92.840413             15.673746           3.964956   79.209440    0.167729  1824.356932         55.457345            2.718171                 0.342973                1065.165192                 39.763953       54.639233       539.938053     2384.000000        1.0        4.930678
+misfire_ignition         2016.710526  2295.789474          39.051842            92.358421             15.515000           1.265105  501.623684    0.166579   634.450000         54.878711            2.694816                 0.348734                1041.986842                 48.061105       54.965000       499.950526     2295.050000        1.0        7.488158
+normal                   2016.405639  2328.538550          39.503797            92.723820             13.970368           1.244770   78.898159    0.163671   622.884925         54.674091            2.686968                 0.351584                1086.207135                 38.786594       54.968124       505.657307     2328.156502        0.0        0.000000
+oil_pressure_low         2016.558739  2335.243553          40.514040            92.840688             15.540974           1.236017   77.982808    0.154814   626.355301         16.523352            1.160745                 0.348181                1071.853868                 38.982350       54.827221       518.629226     2334.601719        1.0        8.979370
+rich_mixture             2016.328947  2360.526316          38.735526            91.929737             15.936053           0.247263   79.463158    0.789421   635.110526         55.114553            2.704553                 0.356753                 997.118421                 39.227553       54.740263       495.839211     2359.828947        1.0        4.971053
+
+Outputs
+-------
+Plots saved to: eda_outputs
+Report saved to: eda_report.txt
+New plots:
+- corr_with_has_fault.png
+- corr_with_fault_severity.png
+- corr_fault_description_heatmap.png

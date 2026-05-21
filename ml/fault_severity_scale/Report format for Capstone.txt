@@ -1,0 +1,275 @@
+Report format for Capstone Project-1
+    1. Introduction
+        1.1 Objective of the project
+
+1.2 Description of the project : 
+This document outlines a comprehensive vehicle health monitoring architecture designed to provide fleet managers with proactive maintenance capabilities, thereby mitigating failures and optimizing operational uptime [1].
+Each vehicle is instrumented with a robust sensor network to continuously monitor the status of all critical subsystems. The monitored domains include:
+    • Fuel and Engine Systems
+    • Battery and Electrical Systems
+    • Tire and Brake Assemblies
+    • Suspension Components
+    • Transmission and Driveline
+    • Cooling, Lubrication, and Exhaust Systems
+    • Chassis Integrity
+    • System-wide Vibration Levels
+Key performance indicators (KPIs) and raw sensor data—such as exhaust $O_2$ levels, coolant temperature, tire pressure, battery voltage, and vibration analytics—are logged by an onboard data acquisition unit. This data is transmitted from the vehicle to a central management platform using secure protocols, which may include periodic batch uploads or a direct GPS satellite link.
+The central dashboard serves as the primary interface for fleet management, providing a consolidated view of the entire fleet's operational status. The platform features real-time health indicators for each asset and integrates GPS-based mapping to display live vehicle locations. This functionality enables managers to proactively monitor engine health, brake performance, fluid levels, tire status, chassis integrity, and vibration anomalies, facilitating a shift from reactive repair to predictive maintenance.
+
+        1.2 Scope of the project
+            1.2.1 Use Case Model (If applicable)
+    2. System Description
+        2.1 Customer/User Profiles
+2.2 Assumptions and Dependencies :  Petrol and Gear Vehicle along with basic amanities and models after 2010.
+2.3 Functional Requirements :
+2.3.1 Engine Health Diagnostics Using Emitted Gases and Key Sensors
+The health of an engine is a complex sum of interconnected systems1. The Engine Control Unit (ECU) monitors these systems using a network of sensors, translating physical conditions into electrical signals to detect abnormalities2. This guide focuses on the top 5 sensors and how emitted gases can be used for advanced diagnostics.
+This table outlines the five most critical sensors for monitoring the factors that directly impact combustion and emissions.
+Sensor
+Monitored Parameter
+Factor / Symptom Detected
+1. O2 / Wideband Sensor
+Oxygen (O₂) Content in Exhaust
+Air-Fuel Mixture Quality 3
+2. MAF / MAP Sensor
+Mass and/or pressure of incoming air
+Air Intake Volume 4
+3. Crankshaft Position Sensor
+Rotational speed/position of crankshaft
+Engine Timing & Misfires 5
+4. Knock Sensor
+High-frequency engine block vibrations
+Combustion Instability 6
+5. Coolant Temp (ECT) Sensor
+Engine coolant temperature
+Engine Overheating 7
+
+Predictive Diagnostics Using Emitted Gases
+Using emitted gases for health prediction is at the forefront of modern diagnostics8.
+    • The Concept: Exhaust emissions are the chemical "fingerprint" of the combustion process9. By analyzing them, we can move from reactive diagnostics (fixing a problem after a fault code) to predictive diagnostics (forecasting a failure)10.
+    • How it Works: Components rarely fail instantly; they degrade over time11. This degradation causes small, gradual changes in combustion quality, which produce "gradual emission drifts"12.
+    • The Goal: Advanced AI platforms can analyze these subtle, real-time emission trends to forecast the remaining useful life of components long before they trigger a "Check Engine" light13.
+Key Sensors for Gas Detection
+    • Oxygen (O₂) Sensor (Lambda Sensor): This is the primary emissions sensor, placed in the exhaust manifold14. It measures the amount of residual oxygen remaining after combustion15. By detecting high or low oxygen, it infers whether the engine is running rich (low O₂) or lean (high O₂).
+    • Wideband Air-Fuel Sensor: This is a high-precision version of the O₂ sensor. Instead of just switching between "rich" and "lean," it provides a precise, wide-range measurement of the exact air-fuel ratio, allowing for much finer engine control.
+
+Diagnostic Guide: Linking Gases to Abnormal Engine Function
+This guide links specific gaseous parameters to the "proof" they provide about engine health and the parts they implicate.
+High Hydrocarbons (HC)
+    • What it is: A chemical signature of unburnt fuel.
+    • Indicates (Proof): Incomplete combustion or a total lack of combustion (misfire). The fuel passed through the cylinder without being properly burned.
+    • Likely Damaged/Abnormal Parts:
+        ◦ Ignition System: Worn spark plugs, a faulty ignition coil, or bad wiring. "HC spikes" are a strong indicator of an intermittent misfire.
+        ◦ Fuel System: A leaking fuel injector dumping too much fuel (a "rich" condition).
+        ◦ Catalytic Converter: A failed converter that can no longer burn off excess HCs.
+High Carbon Monoxide (CO)
+    • What it is: A chemical signature of partially burnt fuel.
+    • Indicates (Proof): Incomplete combustion due to a lack of sufficient oxygen. This is the classic sign of a "rich mixture".
+    • Likely Damaged/Abnormal Parts:
+        ◦ Air Intake: A severely clogged air filter.
+        ◦ Fuel System: A faulty fuel pressure regulator or leaking fuel injector.
+        ◦ Catalytic Converter: A failed converter that is no longer oxidizing CO.
+High Nitrogen Oxides (NOx)
+    • What it is: Gases that form only under conditions of extremely high temperature and pressure.
+    • Indicates (Proof): Excessively high combustion temperatures, often caused by a "lean" (too much air) condition.
+    • Likely Damaged/Abnormal Parts:
+        ◦ EGR System: A malfunctioning or clogged Exhaust Gas Recirculation (EGR) valve. The EGR's purpose is to lower combustion temperatures, so its failure directly causes high NOx.
+        ◦ Fuel System: A lean condition caused by a weak fuel pump or vacuum leak.
+        ◦ Ignition: Ignition timing that is too advanced.
+
+2.3.2 Fluid Condition and Leakage Monitoring
+Fluid condition and leakage detection are essential aspects of engine health monitoring1. An engine relies on three major fluid systems: lubricating oil, coolant, and fuel2. Failures in these systems can lead to severe engine damage, inefficiency, and higher emissions3. The goal is to use sensors to monitor fluid health and detect leakages early4.
+    • Oil Issues: Leakage or quality deterioration leads to excessive wear, blue exhaust smoke, and high friction5.
+    • Coolant Issues: Leakages cause overheating, head gasket failure, and white exhaust smoke6.
+    • Fuel Issues: Leakage results in a rich air–fuel mixture, fire risk, and poor fuel economy7.
+Top 5 Sensors for Fluid Condition & Leakage Detection
+This table details the 5 most critical sensors for monitoring the primary fluid systems, based on the provided documents.
+Sensor
+Purpose
+Placement
+Oil Pressure Sensor
+Detects drop in engine oil pressure, leakage or oil pump failure 8
+Engine block / near oil filter or oil pump 9
+Oil Level Sensor
+Measures engine oil quantity, detects oil leakage 10
+Inside the engine oil sump / oil pan 11
+Coolant Temperature Sensor
+Measures coolant temperature to detect overheating or coolant leak 12
+Engine cylinder head or thermostat housing 13
+Coolant Level Sensor
+Detects drop in coolant level (leakage) 14
+Coolant reservoir / radiator tank 15
+Fuel Pressure Sensor
+Detects fuel pressure drop due to fuel pump malfunction or leakage 16
+Fuel rail / fuel line near injectors 17
+
+
+2.3.3 Battery Health Monitoring
+Battery-dependent components rely on the 12V battery for ignition and operation18. The components with the highest priority are the Starter Motor, Ignition System, and Fuel Pump19, as their failure prevents the vehicle from starting or running.
+Key Factors Affecting Battery Health
+The performance and longevity of a battery depend on several factors20:
+    • Voltage Drop Under Load: Excessive voltage dips (e.g., < 9.6 V during crank) indicate capacity loss21.
+    • Temperature Rise: High temperatures accelerate chemical degradation and self-discharge22.
+    • Current Draw Anomalies: Spikes or high draws can signal shorted components23.
+    • Parasitic Drain: Small current draws when the car is off; high values (> 50 mA) discharge the battery24.
+    • Internal Resistance: Increases with age due to sulfation, reducing the ability to deliver high currents25.
+    • State of Charge (SoC): The ratio of current capacity to full capacity26.
+    • State of Health (SoH): The battery's current performance compared to when it was new27.
+Top 5 Sensors for Detecting Battery Issues
+Factor Monitored
+Best Sensors (1–2)
+Working Principle
+Voltage Drop / Cranking
+INA219, LV25-P Hall Transducer 28
+Measures instantaneous voltage via differential sensing 29
+Current Draw / Load
+ACS758, INA226 30
+Converts magnetic field (from current) into proportional voltage 31
+Temperature
+LM35, DS18B20 32
+Measures temperature via resistance change (e.g., NTC Thermistor) 33
+Parasitic Drain
+INA219 (High-Precision) 34
+Monitors small standby current over time 35
+Internal Resistance / SoH
+MAX17843, BMS IC 36
+Measures frequency response of battery impedance to get SoH directly 37
+
+Basic Diagnostic Formulas
+1. Internal Resistance ()
+
+If : Health is degrading
+
+2. Cranking Voltage ()
+If → Weak battery
+
+3. Parasitic Current
+    • Normal: 
+    • Critical: → Drain issue
+
+2.3.4 Tyre and Brake Monitoring 
+This document outlines the functional requirements for the tyre and brake monitoring subsystem, focusing on capabilities enabled by the 5 most critical sensors.
+A. Tyre Health Monitoring Requirements
+ID
+Functional Requirement
+Description
+Inputs (Sensors Used)
+Outputs
+Acceptance Criteria
+FR-T1
+Tyre Pressure Monitoring
+Measure and display tyre pressure in real-time 50
+Pressure sensors (TPMS) 51
+PSI/kPa readings; warning signal 52
+Alert if deviation >20% from recommended value 53
+FR-T2
+Pressure Drop & Leak Detection
+Detect slow or sudden loss of tyre pressure 54
+Historical pressure data 55
+Alert with leak rate and tyre location 56
+Detects $\geq$10% drop in 1 h or $\geq$20% instant drop 57
+FR-T3
+Tyre Temperature Monitoring
+Measure internal tyre temperature to detect overheating 58
+Temperature sensors 59
+Temperature per wheel; overheating alert 60
+Warning if temperature >80 °C 61
+FR-T5
+Indirect TPMS Fallback
+Use wheel speed and vibration data to detect anomalies 62
+ABS wheel speed sensors 63
+‘Possible under-inflation’ advisory 64
+Detects >2% change in rolling radius 65
+
+B. Brake Health Monitoring Requirements
+ID
+Functional Requirement
+Description
+Inputs (Sensors Used)
+Outputs
+Acceptance Criteria
+FR-B1
+Brake Pad Wear Detection
+Measure brake pad thickness and alert when below limit 66
+Wear sensors 67
+‘Pad OK / Pad Worn’ status 68
+Alert when pad thickness $\leq$3 mm 69
+FR-B2
+Brake Fluid Level Monitoring
+Monitor brake fluid level in master cylinder reservoir 70
+Float or capacitive sensor 71
+Fluid level indicator; ‘Low Fluid’ alert 72
+Alert when fluid below 20% of nominal level 73
+FR-B4
+ABS/EBD Diagnostic Integration
+Read diagnostic codes and wheel speed signals to correlate anomalies 74
+CAN bus (ABS/EBD data) 75
+Diagnostic messages; fault reports 76
+Retrieve & log all brake-related DTCs 77
+FR-B5
+Braking Performance Estimation
+Calculate approximate stopping distance based on current brake condition 78
+Vehicle speed, pressure data 79
+Estimated stopping distance; trend report 80
+Updates after every braking cycle 81
+
+2.3.5 Chassis Health Diagnostics Using Dynamic Sensors
+The health of a vehicle's suspension is a key component of overall chassis stability. The Engine Control Unit (ECU) and other modules monitor various systems, but the physical health of dampers is often overlooked. Our system will use a dedicated sensor to translate physical conditions (chassis oscillation) into electrical signals to detect abnormalities in real-time. This guide focuses on this single, critical aspect of suspension health.
+Key Health Sensor
+This table outlines the single most critical sensor for monitoring the factor that directly impacts chassis stability and oscillation.
+Sensor
+Monitored Parameter
+Factor / Symptom Detected
+1. Accelerometer (IMU)
+Low-frequency (1-3 Hz) vertical chassis acceleration
+Chassis Oscillation / "Bounce" (Damper Failure)
+
+Predictive Diagnostics Using Dynamic Signal Processing
+Using dynamic sensor signatures for health prediction is at the forefront of modern vehicle diagnostics.
+    • The Concept: A vehicle's vibration signature is the physical "fingerprint" of its mechanical state. Specifically, the chassis's response to a road impact (like a bump) is the key indicator of damper health.
+    • How it Works: A damper rarely fails instantly; its damping coefficient slowly drops over time due to fluid degradation or valve wear. This degradation causes a small, gradual "drift" in the chassis's vibration signature, allowing it to oscillate more freely.
+    • The Goal: Our system is designed to analyze this subtle, real-time trend in chassis oscillation to detect a failed damper long before a driver would notice the degraded handling or a traditional inspection would find it.
+Key Sensor for Damping Detection
+    • Accelerometer (IMU): This is the primary vibration sensor for this module. It is placed on the Sprung Mass (Chassis) to measure the exact vertical G-forces and oscillations the driver's body feels. By isolating the 1-3 Hz band, we can precisely measure the chassis's natural resonance, which a healthy damper would otherwise eliminate.
+
+Diagnostic Guide: Linking Sensor Signatures to Abnormal Function
+This guide links the specific sensor signature to the "proof" it provides about vehicle health and the part it implicates.
+High 1-3 Hz Chassis Vibration (FFT Spike)
+    • What it is: A chemical signature of unburnt fuel. (This is an error in the original engine report; let's correct it for our context)
+    • What it is (Corrected): A signature of the chassis oscillating at its own natural frequency.
+    • Indicates (Proof): The damper is no longer dissipating energy in this range. The chassis is "bouncing" uncontrollably after hitting a bump.
+    • Likely Damaged/Abnormal Parts:
+        ◦ Damper (Shock Absorber): This is the classic, definitive sign of a failed damper, either from a loss of damping fluid or a failed internal valve.
+
+2.2 Non-Functional Requirements
+2.2.1 Performance (Data Latency)
+    • Requirement: The system must ensure timely data synchronization from the vehicle to the central dashboard.
+    • Description: For active vehicles, critical alerts (e.g., severe engine fault, low oil pressure) generated onboard must be transmitted and displayed on the Fleet Manager's dashboard within 60 seconds of detection. Standard health data (e.g., routine temperature, tire pressure) must be updated on the dashboard at least once every 10 minutes. The dashboard itself must load all vehicle locations and statuses on the map in under 5 seconds.
+2.2.2 Reliability (Data Integrity and Offline Operation)
+    • Requirement: The system must guarantee zero data loss, even during intermittent connectivity.
+    • Description: The onboard data acquisition unit must be capable of logging sensor data locally for at least 72 hours in the event of a lost connection (e.g., no satellite or cellular signal). Once connectivity is restored, the unit must automatically synchronize all queued historical data to the central platform without any gaps or corruption.
+2.2.3 Security (Access Control and Data Encryption)
+    • Requirement: All system data and access points must be secured against unauthorized access.
+    • Description: Data transmitted from the vehicle (via GPS/satellite) must be encrypted using industry-standard protocols (e.g., TLS 1.2+). Access to the central dashboard must be role-based; Fleet Managers may view all fleet data, while Mechanics may only have access to detailed diagnostic data for vehicles assigned to them. All users must authenticate via a secure login.
+2.2.4 Usability (Dashboard Interface)
+    • Requirement: The central dashboard must be intuitive and easily operable by non-technical staff.
+    • Description: The fleet status map must be the default view upon login for a Fleet Manager. Health indicators must use a simple, universally understood color-code (e.g., Green for OK, Yellow for Warning, Red for Critical Alert). A user must be able to access the detailed health report of any vehicle in no more than two clicks from the main map view.
+2.2.5 Scalability
+    • Requirement: The system architecture must support fleet growth without performance degradation.
+    • Description: The central platform and database must be capable of handling data ingestion and processing from a minimum of 1,000 concurrent vehicle connections. The system's performance must not degrade as the number of vehicles in the fleet scales up to this number.
+
+    3. Design
+        3.1 System design
+            3.1.1 E-R diagram
+            3.1.2 DFD’s
+3.2 : Database Design:
+A relational database (e.g. PostgreSQL) can store the entities above. Tables include: Vehicle, Sensor, Reading, User, Alert. Indexes on timestamp and vehicleID ensure fast queries. Example schema:
+    • Vehicle(VehicleID PK, Name, Type, GPS, etc.)
+    • Sensor(SensorID PK, VehicleID FK, SensorType, LocationDetail, NormalRange)
+    • Reading(ReadingID PK, SensorID FK, Timestamp, Value)
+    • Alert(AlertID PK, VehicleID FK, SensorID FK, Timestamp, AlertType, Severity, Message)
+    • User(UserID PK, Name, Role, Email, Phone)
+Time-series data (SensorReadings) may be partitioned or stored in a time-series optimized table. The schema supports queries like “get last reading from each sensor for vehicle X” or “recent alerts.”
+NoSQL databases (e.g. InfluxDB) could store high-frequency sensor data, but a relational model is straightforward and allows joins for reports (e.g. join Vehicle→Sensor→Reading).
+
+    4. Scheduling and Estimates

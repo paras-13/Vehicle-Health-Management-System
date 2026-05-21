@@ -1,0 +1,8 @@
+{
+  "fault_accuracy": 0.986,
+  "fault_f1_micro": 0.987987987987988,
+  "fault_f1_macro": 0.9777797959616141,
+  "fault_avg_precision_micro": 0.9996236263566647,
+  "severity_rmse": 0.9139302098232325,
+  "severity_r2": 0.9244196043046764
+}

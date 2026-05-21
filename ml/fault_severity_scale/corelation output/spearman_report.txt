@@ -1,0 +1,287 @@
+Spearman Correlation Report
+=============================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Numeric columns: 19
+Threshold: |r| >= 0.7
+
+Strong Correlations (Numeric)
+----------------------------------
+oil_sensor_voltage vs oil_pressure_psi: 1.0000
+oil_pressure_psi vs oil_sensor_voltage: 1.0000
+vehicle_speed_mph vs wheel_speed_rpm: 0.9999
+wheel_speed_rpm vs vehicle_speed_mph: 0.9999
+engine_rpm vs crankshaft_rpm: 0.9921
+crankshaft_rpm vs engine_rpm: 0.9921
+engine_vibration_freq_hz vs engine_rpm: 0.9825
+engine_rpm vs engine_vibration_freq_hz: 0.9825
+crankshaft_rpm vs engine_vibration_freq_hz: 0.9743
+engine_vibration_freq_hz vs crankshaft_rpm: 0.9743
+fault_severity vs has_fault: 0.8427
+has_fault vs fault_severity: 0.8427
+oil_sensor_voltage vs engine_rpm: 0.8163
+engine_rpm vs oil_sensor_voltage: 0.8163
+engine_rpm vs oil_pressure_psi: 0.8163
+oil_pressure_psi vs engine_rpm: 0.8163
+oil_sensor_voltage vs crankshaft_rpm: 0.8108
+crankshaft_rpm vs oil_sensor_voltage: 0.8108
+oil_pressure_psi vs crankshaft_rpm: 0.8108
+crankshaft_rpm vs oil_pressure_psi: 0.8108
+engine_vibration_freq_hz vs oil_sensor_voltage: 0.8080
+oil_sensor_voltage vs engine_vibration_freq_hz: 0.8080
+oil_pressure_psi vs engine_vibration_freq_hz: 0.8080
+engine_vibration_freq_hz vs oil_pressure_psi: 0.8080
+
+Fault vs Feature Correlations (Spearman)
+------------------------------------------
+Target: has_fault
+fault_severity               0.842737
+hc_ppm                       0.182788
+co_percent                   0.179801
+nox_ppm                      0.172532
+chassis_vibration_1_3hz      0.146460
+oil_pressure_psi            -0.091455
+oil_sensor_voltage          -0.091429
+cabin_noise_db               0.055434
+knock_sensor_frequency_hz    0.049881
+ambient_temp_celsius         0.036428
+engine_vibration_freq_hz     0.024320
+engine_temp_celsius         -0.016695
+wheel_speed_rpm              0.012078
+vehicle_speed_mph            0.012027
+year                         0.009241
+crankshaft_rpm              -0.006276
+o2_sensor_percent           -0.005903
+engine_rpm                  -0.005140
+
+Target: fault_severity
+has_fault                    0.842737
+oil_sensor_voltage          -0.183307
+oil_pressure_psi            -0.183285
+hc_ppm                       0.179680
+chassis_vibration_1_3hz      0.148481
+knock_sensor_frequency_hz    0.090894
+engine_vibration_freq_hz     0.042022
+nox_ppm                      0.040672
+co_percent                   0.034102
+ambient_temp_celsius         0.025467
+engine_temp_celsius         -0.017182
+cabin_noise_db               0.013551
+wheel_speed_rpm              0.013392
+vehicle_speed_mph            0.013297
+year                         0.010269
+o2_sensor_percent           -0.004343
+crankshaft_rpm              -0.001143
+engine_rpm                  -0.001138
+
+Fault Type vs Feature (Spearman, one-vs-rest)
+-----------------------------------------------------
+Fault: All systems normal
+has_fault                   -1.000000
+fault_severity              -0.842737
+hc_ppm                      -0.182788
+co_percent                  -0.179801
+nox_ppm                     -0.172532
+chassis_vibration_1_3hz     -0.146460
+oil_pressure_psi             0.091455
+oil_sensor_voltage           0.091429
+cabin_noise_db              -0.055434
+knock_sensor_frequency_hz   -0.049881
+ambient_temp_celsius        -0.036428
+engine_vibration_freq_hz    -0.024320
+engine_temp_celsius          0.016695
+wheel_speed_rpm             -0.012078
+vehicle_speed_mph           -0.012027
+year                        -0.009241
+crankshaft_rpm               0.006276
+o2_sensor_percent            0.005903
+engine_rpm                   0.005140
+
+Fault: Degraded shock absorber
+chassis_vibration_1_3hz      0.426375
+has_fault                    0.216995
+co_percent                  -0.057753
+fault_severity               0.055629
+hc_ppm                      -0.055588
+knock_sensor_frequency_hz   -0.052864
+nox_ppm                     -0.041660
+cabin_noise_db              -0.034573
+oil_pressure_psi             0.027894
+oil_sensor_voltage           0.027855
+vehicle_speed_mph            0.023947
+wheel_speed_rpm              0.023891
+o2_sensor_percent            0.021716
+year                         0.016290
+engine_vibration_freq_hz    -0.015111
+engine_temp_celsius          0.009614
+crankshaft_rpm              -0.008871
+ambient_temp_celsius         0.007812
+engine_rpm                  -0.006515
+
+Fault: Engine misfire - ignition system
+hc_ppm                       0.449856
+fault_severity               0.308481
+has_fault                    0.209341
+engine_vibration_freq_hz     0.126666
+chassis_vibration_1_3hz     -0.062265
+co_percent                  -0.059562
+nox_ppm                     -0.052052
+knock_sensor_frequency_hz   -0.041229
+oil_pressure_psi             0.039292
+oil_sensor_voltage           0.039120
+cabin_noise_db              -0.022164
+year                         0.018327
+ambient_temp_celsius         0.016657
+o2_sensor_percent            0.013780
+vehicle_speed_mph           -0.010500
+wheel_speed_rpm             -0.010380
+crankshaft_rpm              -0.009014
+engine_temp_celsius         -0.007958
+engine_rpm                  -0.007294
+
+Fault: Rich mixture - clogged air filter
+o2_sensor_percent           -0.458997
+co_percent                   0.427023
+has_fault                    0.209341
+hc_ppm                      -0.067657
+knock_sensor_frequency_hz   -0.062982
+nox_ppm                     -0.051613
+chassis_vibration_1_3hz     -0.048417
+fault_severity               0.046747
+oil_pressure_psi             0.044828
+oil_sensor_voltage           0.044824
+cabin_noise_db              -0.032486
+engine_temp_celsius         -0.025262
+ambient_temp_celsius         0.024925
+wheel_speed_rpm             -0.014223
+vehicle_speed_mph           -0.014161
+engine_rpm                   0.010054
+year                        -0.008946
+crankshaft_rpm               0.008434
+engine_vibration_freq_hz    -0.004210
+
+Fault: Low oil pressure
+oil_sensor_voltage          -0.441351
+oil_pressure_psi            -0.441343
+fault_severity               0.414678
+has_fault                    0.199950
+co_percent                  -0.099106
+hc_ppm                      -0.074797
+chassis_vibration_1_3hz     -0.060537
+nox_ppm                     -0.060144
+cabin_noise_db              -0.027383
+knock_sensor_frequency_hz   -0.025249
+ambient_temp_celsius         0.015826
+engine_temp_celsius          0.010569
+wheel_speed_rpm              0.007667
+vehicle_speed_mph            0.007657
+year                         0.007171
+engine_rpm                   0.005009
+crankshaft_rpm               0.004033
+engine_vibration_freq_hz    -0.003622
+o2_sensor_percent           -0.002591
+
+Fault: Lean mixture - weak fuel pump
+o2_sensor_percent            0.435449
+nox_ppm                      0.394291
+has_fault                    0.196854
+chassis_vibration_1_3hz     -0.067949
+hc_ppm                      -0.065562
+co_percent                  -0.051881
+oil_pressure_psi             0.051181
+oil_sensor_voltage           0.051121
+fault_severity               0.040257
+cabin_noise_db              -0.034607
+knock_sensor_frequency_hz   -0.028011
+wheel_speed_rpm              0.027135
+vehicle_speed_mph            0.027011
+ambient_temp_celsius         0.018756
+crankshaft_rpm               0.018498
+engine_rpm                   0.016501
+engine_temp_celsius          0.010414
+engine_vibration_freq_hz     0.006990
+year                         0.006146
+
+Fault: Engine detonation/knocking
+knock_sensor_frequency_hz    0.425771
+fault_severity               0.289858
+has_fault                    0.191823
+chassis_vibration_1_3hz     -0.081751
+co_percent                  -0.067611
+nox_ppm                     -0.060498
+hc_ppm                      -0.044799
+oil_sensor_voltage           0.034405
+oil_pressure_psi             0.034229
+cabin_noise_db              -0.025350
+vehicle_speed_mph            0.006668
+wheel_speed_rpm              0.006564
+year                         0.006489
+engine_temp_celsius          0.005616
+engine_vibration_freq_hz    -0.005093
+engine_rpm                   0.005058
+crankshaft_rpm               0.005006
+o2_sensor_percent            0.003736
+ambient_temp_celsius         0.003392
+
+Fault: Failed catalytic converter
+co_percent                   0.382411
+hc_ppm                       0.356557
+has_fault                    0.185393
+nox_ppm                     -0.064535
+chassis_vibration_1_3hz     -0.058865
+fault_severity               0.056516
+knock_sensor_frequency_hz   -0.042894
+engine_vibration_freq_hz    -0.031658
+engine_temp_celsius         -0.029008
+engine_rpm                  -0.023342
+crankshaft_rpm              -0.021781
+ambient_temp_celsius         0.014709
+cabin_noise_db              -0.011664
+year                        -0.011575
+o2_sensor_percent           -0.010386
+oil_sensor_voltage           0.009053
+oil_pressure_psi             0.008981
+vehicle_speed_mph           -0.007368
+wheel_speed_rpm             -0.007323
+
+Fault: EGR valve malfunction
+nox_ppm                      0.393683
+has_fault                    0.183103
+chassis_vibration_1_3hz     -0.065050
+hc_ppm                      -0.057924
+fault_severity               0.039275
+co_percent                  -0.033283
+oil_sensor_voltage           0.027581
+oil_pressure_psi             0.027520
+engine_vibration_freq_hz    -0.016878
+year                        -0.016511
+cabin_noise_db              -0.014865
+knock_sensor_frequency_hz   -0.014839
+o2_sensor_percent            0.012517
+wheel_speed_rpm             -0.009356
+vehicle_speed_mph           -0.009232
+engine_rpm                  -0.005674
+ambient_temp_celsius        -0.004147
+crankshaft_rpm              -0.003290
+engine_temp_celsius          0.002571
+
+Fault: Excessive cabin noise
+cabin_noise_db               0.378211
+has_fault                    0.167810
+hc_ppm                      -0.064146
+co_percent                  -0.062760
+chassis_vibration_1_3hz     -0.057273
+nox_ppm                     -0.054025
+fault_severity               0.048775
+ambient_temp_celsius        -0.024089
+oil_sensor_voltage           0.020462
+oil_pressure_psi             0.020401
+engine_vibration_freq_hz    -0.011451
+knock_sensor_frequency_hz   -0.007332
+engine_temp_celsius          0.006580
+year                        -0.006461
+crankshaft_rpm              -0.002241
+engine_rpm                  -0.001852
+o2_sensor_percent           -0.001610
+wheel_speed_rpm             -0.001489
+vehicle_speed_mph           -0.001477
+

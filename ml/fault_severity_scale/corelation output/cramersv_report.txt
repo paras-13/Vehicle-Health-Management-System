@@ -1,0 +1,12 @@
+Cramer's V Report
+===================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Categorical columns: ['record_id', 'vehicle_id', 'health_status', 'fault_description', 'has_fault_cat', 'fault_severity_cat']
+
+                    record_id  vehicle_id  health_status  fault_description  has_fault_cat  fault_severity_cat
+record_id                 1.0    1.000000       1.000000           1.000000       1.000000            1.000000
+vehicle_id                1.0    1.000000       0.097536           0.097536       0.094448            0.091388
+health_status             1.0    0.097536       1.000000           1.000000       1.000000            0.762200
+fault_description         1.0    0.097536       1.000000           1.000000       1.000000            0.762200
+has_fault_cat             1.0    0.094448       1.000000           1.000000       1.000000            0.729933
+fault_severity_cat        1.0    0.091388       0.762200           0.762200       0.729933            1.000000

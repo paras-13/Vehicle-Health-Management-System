@@ -1,0 +1,23 @@
+Multiple Regression Report
+==========================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+R^2: 0.6540
+RMSE: 1.9765
+
+Top coefficients by absolute value:
+                 feature      coef
+      oil_sensor_voltage -8.005675
+              co_percent  4.209125
+ chassis_vibration_1_3hz  2.538655
+engine_vibration_freq_hz  0.308037
+       o2_sensor_percent  0.190128
+        oil_pressure_psi  0.156693
+       vehicle_speed_mph -0.127339
+          cabin_noise_db  0.070191
+              engine_rpm -0.010658
+         wheel_speed_rpm  0.010086
+          crankshaft_rpm  0.007046
+                  hc_ppm  0.005671
+     engine_temp_celsius -0.004335
+                    year  0.003765
+                 nox_ppm  0.001951

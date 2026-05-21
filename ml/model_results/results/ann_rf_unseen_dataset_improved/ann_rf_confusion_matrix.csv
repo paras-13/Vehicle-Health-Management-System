@@ -1,0 +1,12 @@
+,All systems normal,Degraded shock absorber,EGR valve malfunction,Engine detonation/knocking,Engine misfire - ignition system,Excessive cabin noise,Failed catalytic converter,Failed shock absorber,Lean mixture - weak fuel pump,Low oil pressure,Rich mixture - clogged air filter
+All systems normal,1738,0,0,0,0,0,0,0,0,0,0
+Degraded shock absorber,252,78,0,0,0,0,0,76,0,0,0
+EGR valve malfunction,86,0,210,0,0,0,0,0,0,0,0
+Engine detonation/knocking,68,0,0,255,0,0,0,0,0,0,0
+Engine misfire - ignition system,90,0,0,0,290,0,0,0,0,0,0
+Excessive cabin noise,130,0,0,0,0,121,0,0,0,0,0
+Failed catalytic converter,82,0,0,0,15,0,116,0,0,0,90
+Failed shock absorber,3,6,0,0,0,0,0,226,0,0,0
+Lean mixture - weak fuel pump,207,0,65,0,0,0,0,0,67,0,0
+Low oil pressure,126,0,0,0,0,0,0,0,0,223,0
+Rich mixture - clogged air filter,92,0,0,0,0,0,0,0,0,0,288

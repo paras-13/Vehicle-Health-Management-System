@@ -1,0 +1,31 @@
+CCA Report (Multiple Groupings)
+=================================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+
+fault_related vs non_fault_sensors
+------------------------------
+Set1: ['has_fault', 'fault_severity']
+Set2: ['year', 'engine_rpm', 'vehicle_speed_mph', 'engine_temp_celsius', 'ambient_temp_celsius', 'o2_sensor_percent', 'hc_ppm', 'co_percent', 'nox_ppm', 'oil_pressure_psi', 'oil_sensor_voltage', 'chassis_vibration_1_3hz', 'knock_sensor_frequency_hz', 'engine_vibration_freq_hz', 'cabin_noise_db', 'wheel_speed_rpm', 'crankshaft_rpm']
+Canonical correlations: [np.float64(0.8087433746290483), np.float64(0.6553039832808374)]
+
+engine_combustion vs vehicle_ambient
+------------------------------
+Set1: ['engine_rpm', 'engine_temp_celsius', 'oil_pressure_psi', 'oil_sensor_voltage', 'crankshaft_rpm', 'engine_vibration_freq_hz', 'knock_sensor_frequency_hz', 'o2_sensor_percent']
+Set2: ['vehicle_speed_mph', 'wheel_speed_rpm', 'ambient_temp_celsius', 'cabin_noise_db', 'chassis_vibration_1_3hz', 'hc_ppm', 'co_percent', 'nox_ppm']
+Canonical correlations: [np.float64(0.7580191216386685), np.float64(0.49793117175189305), np.float64(0.30224811946972363)]
+
+vibration_noise vs combustion_metrics
+------------------------------
+Set1: ['chassis_vibration_1_3hz', 'engine_vibration_freq_hz', 'cabin_noise_db', 'knock_sensor_frequency_hz']
+Set2: ['engine_rpm', 'engine_temp_celsius', 'o2_sensor_percent', 'hc_ppm', 'co_percent', 'nox_ppm', 'oil_pressure_psi']
+Canonical correlations: [np.float64(0.994300987800456), np.float64(0.34663124260948547), np.float64(0.02437780538199424)]
+
+speed_rotational vs emissions
+------------------------------
+Set1: ['vehicle_speed_mph', 'wheel_speed_rpm', 'crankshaft_rpm', 'engine_rpm']
+Set2: ['hc_ppm', 'co_percent', 'nox_ppm', 'o2_sensor_percent']
+Canonical correlations: [np.float64(0.038748585933295505), np.float64(0.028967685391316923), np.float64(0.01412371579438868)]
+
+electrical vs mechanical: skipped (insufficient columns)
+
+Summary CSV: cca_outputs/cca_summary.csv

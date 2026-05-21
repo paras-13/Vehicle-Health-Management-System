@@ -1,0 +1,175 @@
+SEM Report (Fault Type vs Feature)
+====================================
+Dataset: /home/atharva/Desktop/TRIALS/new eda.csv
+Note: fault_description is categorical; SEM is fit on a binary indicator (one-vs-rest) and treated as continuous for estimation.
+
+Fault: All systems normal
+------------------------------
+Selected features: ['co_percent', 'nox_ppm', 'hc_ppm', 'chassis_vibration_1_3hz', 'knock_sensor_frequency_hz']
+Model:
+fault_indicator ~ co_percent + nox_ppm + hc_ppm + chassis_vibration_1_3hz + knock_sensor_frequency_hz
+Fit Statistics:
+       DoF  DoF Baseline      chi2  chi2 p-value  chi2 Baseline       CFI  GFI  AGFI  NFI       TLI  RMSEA   AIC        BIC        LogLik
+Value   15            20  0.000021           1.0    3296.255285  1.004578  1.0   1.0  1.0  1.006105      0  12.0  51.103159  4.270524e-09
+Parameters:
+           lval op                      rval  Estimate  Std. Err    z-value  p-value
+fault_indicator  ~                co_percent -0.663429  0.021809 -30.419926      0.0
+fault_indicator  ~                   nox_ppm -0.000360  0.000010 -35.432918      0.0
+fault_indicator  ~                    hc_ppm -0.001115  0.000040 -28.102505      0.0
+fault_indicator  ~   chassis_vibration_1_3hz -0.271128  0.007747 -34.998161      0.0
+fault_indicator  ~ knock_sensor_frequency_hz -0.000059  0.000002 -26.996652      0.0
+fault_indicator ~~           fault_indicator  0.133309  0.002666  50.000000      0.0
+
+Fault: Degraded shock absorber
+------------------------------
+Selected features: ['chassis_vibration_1_3hz', 'co_percent', 'hc_ppm', 'nox_ppm', 'knock_sensor_frequency_hz']
+Model:
+fault_indicator ~ chassis_vibration_1_3hz + co_percent + hc_ppm + nox_ppm + knock_sensor_frequency_hz
+Fit Statistics:
+       DoF  DoF Baseline     chi2  chi2 p-value  chi2 Baseline       CFI  GFI  AGFI  NFI       TLI  RMSEA   AIC        BIC        LogLik
+Value   15            20  0.00002           1.0    1894.197831  1.008003  1.0   1.0  1.0  1.010671      0  12.0  51.103159  4.007622e-09
+Parameters:
+           lval op                      rval  Estimate  Std. Err   z-value  p-value
+fault_indicator  ~   chassis_vibration_1_3hz  0.174406  0.005112 34.116371 0.000000
+fault_indicator  ~                co_percent -0.062145  0.014391 -4.318195 0.000016
+fault_indicator  ~                    hc_ppm -0.000100  0.000026 -3.816105 0.000136
+fault_indicator  ~                   nox_ppm -0.000028  0.000007 -4.178170 0.000029
+fault_indicator  ~ knock_sensor_frequency_hz -0.000006  0.000001 -3.940726 0.000081
+fault_indicator ~~           fault_indicator  0.058050  0.001161 50.000000 0.000000
+
+Fault: Engine misfire - ignition system
+------------------------------
+Selected features: ['hc_ppm', 'engine_vibration_freq_hz', 'co_percent', 'chassis_vibration_1_3hz', 'nox_ppm']
+Model:
+fault_indicator ~ hc_ppm + engine_vibration_freq_hz + co_percent + chassis_vibration_1_3hz + nox_ppm
+Fit Statistics:
+       DoF  DoF Baseline      chi2  chi2 p-value  chi2 Baseline       CFI  GFI  AGFI  NFI       TLI  RMSEA   AIC        BIC        LogLik
+Value   15            20  0.000635           1.0    6652.470398  1.002262  1.0   1.0  1.0  1.003015      0  12.0  51.103159  1.270215e-07
+Parameters:
+           lval op                     rval  Estimate  Std. Err    z-value  p-value
+fault_indicator  ~                   hc_ppm  0.001652  0.000016 105.643749 0.000000
+fault_indicator  ~ engine_vibration_freq_hz  0.000513  0.000114   4.498211 0.000007
+fault_indicator  ~               co_percent -0.241566  0.008516 -28.366403 0.000000
+fault_indicator  ~  chassis_vibration_1_3hz -0.012267  0.003016  -4.066817 0.000048
+fault_indicator  ~                  nox_ppm -0.000014  0.000004  -3.604341 0.000313
+fault_indicator ~~          fault_indicator  0.020559  0.000411  50.000000 0.000000
+
+Fault: Rich mixture - clogged air filter
+------------------------------
+Selected features: ['co_percent', 'o2_sensor_percent', 'hc_ppm', 'chassis_vibration_1_3hz', 'nox_ppm']
+Model:
+fault_indicator ~ co_percent + o2_sensor_percent + hc_ppm + chassis_vibration_1_3hz + nox_ppm
+Fit Statistics:
+       DoF  DoF Baseline      chi2  chi2 p-value  chi2 Baseline       CFI  GFI  AGFI  NFI       TLI  RMSEA   AIC        BIC        LogLik
+Value   15            20  0.001174           1.0    5144.060908  1.002927  1.0   1.0  1.0  1.003903      0  12.0  51.103159  2.347005e-07
+Parameters:
+           lval op                    rval  Estimate  Std. Err    z-value  p-value
+fault_indicator  ~              co_percent  0.648163  0.011692  55.437561 0.000000
+fault_indicator  ~       o2_sensor_percent -0.072863  0.003589 -20.300396 0.000000
+fault_indicator  ~                  hc_ppm -0.000372  0.000021 -18.025687 0.000000
+fault_indicator  ~ chassis_vibration_1_3hz -0.018074  0.004011  -4.506428 0.000007
+fault_indicator  ~                 nox_ppm  0.000027  0.000006   4.671801 0.000003
+fault_indicator ~~         fault_indicator  0.036347  0.000727  50.000000 0.000000
+
+Fault: Low oil pressure
+------------------------------
+Selected features: ['oil_sensor_voltage', 'oil_pressure_psi', 'co_percent', 'hc_ppm', 'nox_ppm']
+Model:
+fault_indicator ~ oil_sensor_voltage + oil_pressure_psi + co_percent + hc_ppm + nox_ppm
+Fit Statistics:
+       DoF  DoF Baseline      chi2  chi2 p-value  chi2 Baseline       CFI       GFI      AGFI       NFI       TLI  RMSEA        AIC        BIC    LogLik
+Value   15            20  0.078884           1.0   56399.808795  1.000265  0.999999  0.999998  0.999999  1.000353      0  11.999968  51.103128  0.000016
+Parameters:
+           lval op               rval  Estimate  Std. Err   z-value      p-value
+fault_indicator  ~ oil_sensor_voltage -0.000912  0.928657 -0.000982 9.992165e-01
+fault_indicator  ~   oil_pressure_psi -0.011225  0.037151 -0.302149 7.625389e-01
+fault_indicator  ~         co_percent -0.068449  0.011198 -6.112609 9.801555e-10
+fault_indicator  ~             hc_ppm -0.000094  0.000020 -4.599475 4.235566e-06
+fault_indicator  ~            nox_ppm -0.000029  0.000005 -5.595814 2.195893e-08
+fault_indicator ~~    fault_indicator  0.035949  0.000719 50.000000 0.000000e+00
+
+Fault: Lean mixture - weak fuel pump
+------------------------------
+Selected features: ['o2_sensor_percent', 'nox_ppm', 'co_percent', 'chassis_vibration_1_3hz', 'hc_ppm']
+Model:
+fault_indicator ~ o2_sensor_percent + nox_ppm + co_percent + chassis_vibration_1_3hz + hc_ppm
+Fit Statistics:
+       DoF  DoF Baseline      chi2  chi2 p-value  chi2 Baseline       CFI  GFI  AGFI  NFI       TLI  RMSEA   AIC        BIC        LogLik
+Value   15            20  0.000013           1.0    8161.272806  1.001842  1.0   1.0  1.0  1.002457      0  12.0  51.103159  2.614165e-09
+Parameters:
+           lval op                    rval  Estimate  Std. Err   z-value  p-value
+fault_indicator  ~       o2_sensor_percent  0.220827  0.002519 87.680259 0.000000
+fault_indicator  ~                 nox_ppm  0.000094  0.000004 23.016696 0.000000
+fault_indicator  ~              co_percent  0.145649  0.008204 17.753242 0.000000
+fault_indicator  ~ chassis_vibration_1_3hz -0.011004  0.002814 -3.910070 0.000092
+fault_indicator  ~                  hc_ppm -0.000121  0.000014 -8.342220 0.000000
+fault_indicator ~~         fault_indicator  0.017896  0.000358 50.000000 0.000000
+
+Fault: Engine detonation/knocking
+------------------------------
+Selected features: ['knock_sensor_frequency_hz', 'co_percent', 'chassis_vibration_1_3hz', 'nox_ppm', 'hc_ppm']
+Model:
+fault_indicator ~ knock_sensor_frequency_hz + co_percent + chassis_vibration_1_3hz + nox_ppm + hc_ppm
+Fit Statistics:
+       DoF  DoF Baseline      chi2  chi2 p-value  chi2 Baseline       CFI  GFI  AGFI  NFI       TLI  RMSEA        AIC        BIC        LogLik
+Value   15            20  0.001652           1.0   11092.979203  1.001354  1.0   1.0  1.0  1.001806      0  11.999999  51.103158  3.303248e-07
+Parameters:
+           lval op                      rval  Estimate     Std. Err    z-value  p-value
+fault_indicator  ~ knock_sensor_frequency_hz  0.000096 5.200567e-07 183.633509 0.000000
+fault_indicator  ~                co_percent -0.005151 5.162636e-03  -0.997689 0.318430
+fault_indicator  ~   chassis_vibration_1_3hz -0.003623 1.833856e-03  -1.975350 0.048228
+fault_indicator  ~                   nox_ppm -0.000008 2.408245e-06  -3.245202 0.001174
+fault_indicator  ~                    hc_ppm -0.000023 9.395482e-06  -2.461897 0.013820
+fault_indicator ~~           fault_indicator  0.007470 1.494038e-04  50.000000 0.000000
+
+Fault: Failed catalytic converter
+------------------------------
+Selected features: ['co_percent', 'hc_ppm', 'nox_ppm', 'chassis_vibration_1_3hz', 'knock_sensor_frequency_hz']
+Model:
+fault_indicator ~ co_percent + hc_ppm + nox_ppm + chassis_vibration_1_3hz + knock_sensor_frequency_hz
+Fit Statistics:
+       DoF  DoF Baseline      chi2  chi2 p-value  chi2 Baseline       CFI  GFI  AGFI  NFI       TLI  RMSEA   AIC        BIC        LogLik
+Value   15            20  0.000802           1.0     3235.86352  1.004664  1.0   1.0  1.0  1.006219      0  12.0  51.103159  1.604322e-07
+Parameters:
+           lval op                      rval     Estimate  Std. Err   z-value  p-value
+fault_indicator  ~                co_percent 5.479034e-01  0.010992 49.844747 0.000000
+fault_indicator  ~                    hc_ppm 4.288621e-04  0.000020 21.438060 0.000000
+fault_indicator  ~                   nox_ppm 8.527637e-07  0.000005  0.166309 0.867914
+fault_indicator  ~   chassis_vibration_1_3hz 2.474068e-03  0.003905  0.633626 0.526325
+fault_indicator  ~ knock_sensor_frequency_hz 8.654755e-07  0.000001  0.781611 0.434443
+fault_indicator ~~           fault_indicator 3.386553e-02  0.000677 50.000000 0.000000
+
+Fault: EGR valve malfunction
+------------------------------
+Selected features: ['nox_ppm', 'chassis_vibration_1_3hz', 'hc_ppm', 'co_percent', 'knock_sensor_frequency_hz']
+Model:
+fault_indicator ~ nox_ppm + chassis_vibration_1_3hz + hc_ppm + co_percent + knock_sensor_frequency_hz
+Fit Statistics:
+       DoF  DoF Baseline      chi2  chi2 p-value  chi2 Baseline       CFI       GFI      AGFI       NFI       TLI  RMSEA        AIC        BIC        LogLik
+Value   15            20  0.002103           1.0    3833.377213  1.003933  0.999999  0.999999  0.999999  1.005244      0  11.999999  51.103158  4.205440e-07
+Parameters:
+           lval op                      rval      Estimate  Std. Err   z-value  p-value
+fault_indicator  ~                   nox_ppm  3.093186e-04  0.000005 64.723518 0.000000
+fault_indicator  ~   chassis_vibration_1_3hz -2.186515e-03  0.003639 -0.600819 0.547960
+fault_indicator  ~                    hc_ppm -1.423014e-05  0.000019 -0.763215 0.445335
+fault_indicator  ~                co_percent -4.516171e-03  0.010245 -0.440814 0.659347
+fault_indicator  ~ knock_sensor_frequency_hz -4.218432e-07  0.000001 -0.408749 0.682724
+fault_indicator ~~           fault_indicator  2.941833e-02  0.000588 50.000000 0.000000
+
+Fault: Excessive cabin noise
+------------------------------
+Selected features: ['cabin_noise_db', 'co_percent', 'hc_ppm', 'nox_ppm', 'chassis_vibration_1_3hz']
+Model:
+fault_indicator ~ cabin_noise_db + co_percent + hc_ppm + nox_ppm + chassis_vibration_1_3hz
+Fit Statistics:
+       DoF  DoF Baseline      chi2  chi2 p-value  chi2 Baseline       CFI  GFI  AGFI  NFI       TLI  RMSEA   AIC        BIC        LogLik
+Value   15            20  0.000032           1.0    4643.222965  1.003244  1.0   1.0  1.0  1.004326      0  12.0  51.103159  6.421366e-09
+Parameters:
+           lval op                    rval  Estimate  Std. Err   z-value      p-value
+fault_indicator  ~          cabin_noise_db  0.018376  0.000237 77.432994 0.000000e+00
+fault_indicator  ~              co_percent -0.040429  0.008611 -4.695087 2.664938e-06
+fault_indicator  ~                  hc_ppm -0.000063  0.000016 -3.996196 6.436853e-05
+fault_indicator  ~                 nox_ppm -0.000020  0.000004 -5.052819 4.353363e-07
+fault_indicator  ~ chassis_vibration_1_3hz -0.016534  0.003055 -5.411554 6.248008e-08
+fault_indicator ~~         fault_indicator  0.020949  0.000419 50.000000 0.000000e+00
+

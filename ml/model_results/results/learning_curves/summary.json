@@ -1,0 +1,8 @@
+{
+  "files": [
+    "sklearn_mlp_train_size_curve.csv",
+    "sklearn_mlp_train_size_curve.png",
+    "torch_mlp_epoch_curve.csv",
+    "torch_mlp_epoch_curve.png"
+  ]
+}

@@ -1,0 +1,12 @@
+label,tp,fp,fn,tn
+All systems normal,869,14,0,1617
+Degraded shock absorber,176,17,27,2280
+EGR valve malfunction,148,0,0,2352
+Engine detonation/knocking,161,0,0,2339
+Engine misfire - ignition system,190,0,0,2310
+Excessive cabin noise,125,0,0,2375
+Failed catalytic converter,147,0,5,2348
+Failed shock absorber,101,18,17,2364
+Lean mixture - weak fuel pump,170,0,0,2330
+Low oil pressure,174,0,0,2326
+Rich mixture - clogged air filter,190,0,0,2310

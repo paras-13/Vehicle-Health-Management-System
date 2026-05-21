@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.75,
+  "f1_micro": 0.75,
+  "f1_macro": 0.6613163843773769,
+  "unknown_label_count": 0
+}
